@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nita Sablon — Percetakan & Sablon Lengkap</title>
+  <meta name="description" content="Profil resmi Nita Sablon. Melayani cetak undangan, spanduk, poster, klip obat sablon apotek, faktur nota NCR, sablon kaos, dan stiker label.">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    :root {
+      --primary-navy: #0f172a;
+      --brand-cyan: #0284c7;
+      --brand-cyan-light: #e0f2fe;
+      --accent-amber: #f59e0b;
+      --accent-amber-hover: #d97706;
+      --surface-bg: #f8fafc;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: 'Inter', sans-serif;
+      background-color: var(--surface-bg);
+      color: var(--text-main);
+    }
+
+    h1, h2, h3, h4, h5, h6, .navbar-brand, .btn, .main-tab-btn {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0.7rem 0;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary-navy), var(--brand-cyan));
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    /* Compact Intro Banner */
+    .intro-banner {
+      background: linear-gradient(135deg, var(--primary-navy) 0%, #1e293b 65%, #0369a1 100%);
+      color: #ffffff;
+      padding: clamp(2.25rem, 5vw, 3.5rem) 0;
+    }
+
+    .intro-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #bae6fd;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.35rem 0.9rem;
+      border-radius: 50px;
+      margin-bottom: 0.9rem;
+    }
+
+    .intro-title {
+      font-size: clamp(1.75rem, 4vw, 2.65rem);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .intro-desc {
+      font-size: clamp(0.95rem, 1.4vw, 1.08rem);
+      color: #cbd5e1;
+      max-width: 650px;
+    }
+
+    .btn-wa-main {
+      background-color: var(--accent-amber);
+      border-color: var(--accent-amber);
+      color: var(--primary-navy);
+      font-weight: 700;
+      border-radius: 10px;
+      padding: 0.65rem 1.3rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .btn-wa-main:hover {
+      background-color: var(--accent-amber-hover);
+      border-color: var(--accent-amber-hover);
+      color: #ffffff;
+    }
+
+    /* Main Filter Navigation Bar */
+    .main-filter-bar {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 61px;
+      z-index: 1020;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+
+    .main-tabs-scroll {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 0;
+      scrollbar-width: none;
+    }
+
+    .main-tabs-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .main-tab-btn {
+      white-space: nowrap;
+      border: 1.5px solid #e2e8f0;
+      background: #f8fafc;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.55rem 1.15rem;
+      border-radius: 12px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .main-tab-btn:hover {
+      border-color: var(--brand-cyan);
+      color: var(--brand-cyan);
+    }
+
+    .main-tab-btn.active {
+      background: var(--primary-navy);
+      border-color: var(--primary-navy);
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.16);
+    }
+
+    /* Sub-filter pills */
+    .sub-filter-scroll {
+      display: flex;
+      gap: 0.45rem;
+      overflow-x: auto;
+      padding-bottom: 0.35rem;
+      scrollbar-width: none;
+    }
+
+    .sub-filter-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .sub-pill {
+      white-space: nowrap;
+      border-radius: 50px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: var(--text-main);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.4rem 1rem;
+      min-height: 38px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sub-pill.active, .sub-pill:hover {
+      background: var(--brand-cyan);
+      border-color: var(--brand-cyan);
+      color: #ffffff;
+    }
+
+    /* Cards */
+    .content-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 1.35rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .content-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 24px -10px rgba(15, 23, 42, 0.1);
+      border-color: #bae6fd;
+    }
+
+    .icon-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--brand-cyan-light);
+      color: var(--brand-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .spec-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.65rem 0 1.1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .spec-list li {
+      margin-bottom: 0.3rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.45rem;
+    }
+
+    .spec-list li i {
+      color: #10b981;
+      margin-top: 2px;
+    }
+
+    /* Catalog Visual Banner */
+    .catalog-thumb {
+      height: 135px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      margin-bottom: 1rem;
+      text-align: center;
+      padding: 0.75rem;
+    }
+
+    /* Step Number */
+    .step-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--brand-cyan);
+      color: #ffffff;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .form-control, .form-select {
+      min-height: 44px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+    }
+
+    /* Floating WA */
+    .floating-wa {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 1050;
+      background: #25d366;
+      color: #ffffff;
+      padding: 0.7rem 1.15rem;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .floating-wa:hover {
+      background: #1fb858;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar sticky-top">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-dark m-0" href="#">
+        <span class="brand-icon"><i class="bi bi-printer-fill"></i></span>
+        <span>Nita <span style="color: var(--brand-cyan);">Sablon</span></span>
+      </a>
+      <a href="https://wa.me/6281371670202?text=Halo%20Nita%20Sablon,%20saya%20ingin%20tanya%20info%20cetak." class="btn btn-wa-main btn-sm">
+        <i class="bi bi-whatsapp me-1"></i>0813-7167-0202
+      </a>
+    </div>
+  </nav>
+
+  <!-- INTRO HERO (RINGKAS & PADAT) -->
+  <header class="intro-banner">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-8">
+          <div class="intro-badge">
+            <i class="bi bi-patch-check-fill"></i> Profil Resmi Usaha Percetakan & Sablon
+          </div>
+          <h1 class="intro-title mb-2">Selamat Datang di <span style="color: #38bdf8;">Nita Sablon</span></h1>
+          <p class="intro-desc mb-3">
+            Kami adalah jasa percetakan dan sablon yang melayani cetak <strong>Undangan, Spanduk, Poster, Klip Obat Sablon, Faktur Nota NCR, Sablon Kaos, hingga Stiker Label</strong> dengan hasil rapi, warna tajam, dan harga bersahabat.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <button type="button" class="btn btn-wa-main switch-tab-shortcut" data-target-tab="tab-order">
+              <i class="bi bi-bag-check me-2"></i>Cara Order & Form WA
+            </button>
+            <button type="button" class="btn btn-outline-light fw-semibold switch-tab-shortcut" data-target-tab="tab-katalog" style="border-radius: 10px; min-height: 44px;">
+              <i class="bi bi-images me-2"></i>Lihat Katalog
+            </button>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="p-3 rounded-4" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);">
+            <div class="small text-info fw-bold mb-2">INFO CEPAT NITA SABLON</div>
+            <div class="d-flex flex-column gap-2 small">
+              <div><i class="bi bi-check2-circle text-warning me-2"></i>Terima cetak satuan maupun partai besar</div>
+              <div><i class="bi bi-check2-circle text-warning me-2"></i>Bisa bantu setting & rapikan desain</div>
+              <div><i class="bi bi-check2-circle text-warning me-2"></i>Buka Senin – Sabtu (08.00 – 17.30 WIB)</div>
+              <div><i class="bi bi-whatsapp text-success me-2"></i>WA Admin: <strong>0813-7167-0202</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- FILTER UTAMA (PILIH TAMPILAN MENU) -->
+  <div class="main-filter-bar">
+    <div class="container">
+      <div class="main-tabs-scroll" role="tablist">
+        <button class="main-tab-btn active" data-tab="tab-layanan">
+          <i class="bi bi-grid-fill"></i> Layanan Cetak
+        </button>
+        <button class="main-tab-btn" data-tab="tab-katalog">
+          <i class="bi bi-collection-fill"></i> Katalog Produk
+        </button>
+        <button class="main-tab-btn" data-tab="tab-order">
+          <i class="bi bi-cart-check-fill"></i> Cara Order & Pesan WA
+        </button>
+        <button class="main-tab-btn" data-tab="tab-tentang">
+          <i class="bi bi-info-circle-fill"></i> Tentang & FAQ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AREA KONTEN DINAMIS BERDASARKAN FILTER TAB -->
+  <main class="py-4 py-md-5">
+    <div class="container">
+
+      <!-- ========================================================= -->
+      <!-- TAB 1: LAYANAN CETAK (DENGAN SUB-FILTER & PENCARIAN)      -->
+      <!-- ========================================================= -->
+      <section id="tab-layanan" class="tab-panel">
+        <div class="row g-3 align-items-center mb-4">
+          <div class="col-12 col-md-5">
+            <h2 class="h4 fw-bold m-0">Daftar Layanan Cetak & Sablon</h2>
+            <small class="text-muted">Filter kategori atau cari layanan yang Anda butuhkan</small>
+          </div>
+          <div class="col-12 col-md-7">
+            <div class="input-group">
+              <span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-muted"></i></span>
+              <input type="text" id="serviceSearchInput" class="form-control border-start-0" placeholder="Ketik nama cetakan... (misal: undangan, klip obat, faktur, spanduk)">
+            </div>
+          </div>
+        </div>
+
+        <!-- Sub-Filter Kategori Layanan -->
+        <div class="sub-filter-scroll mb-4">
+          <button class="sub-pill active" data-subfilter="all">Semua Layanan (9)</button>
+          <button class="sub-pill" data-subfilter="undangan">Undangan & Acara</button>
+          <button class="sub-pill" data-subfilter="promosi">Spanduk & Promosi</button>
+          <button class="sub-pill" data-subfilter="medis-usaha">Klip Obat & Faktur Usaha</button>
+          <button class="sub-pill" data-subfilter="sablon-label">Sablon & Stiker Label</button>
+        </div>
+
+        <div class="row g-3 g-md-4" id="servicesContainer">
+          <!-- 1. Undangan -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="undangan">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-envelope-paper-heart"></i></div>
+                <h5 class="fw-bold mb-1">Cetak Undangan</h5>
+                <p class="text-muted small mb-2">Undangan pernikahan, khitanan, syukuran, hingga undangan resmi.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Bahan Art Carton, BC & Blangko</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Gratis denah lokasi & plastik kemasan</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Cetak Undangan">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Spanduk & Banner -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="promosi">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-megaphone"></i></div>
+                <h5 class="fw-bold mb-1">Spanduk, Baliho & X-Banner</h5>
+                <p class="text-muted small mb-2">Media promosi toko, usaha, spanduk acara, dan standing banner.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Bahan Flexi China, Korea & Jerman</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Finishing mata ayam / selongsong rapi</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Spanduk / Banner">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- 3. Poster & Brosur -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="promosi">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-file-earmark-richtext"></i></div>
+                <h5 class="fw-bold mb-1">Poster, Brosur & Flyer</h5>
+                <p class="text-muted small mb-2">Cetak brosur lipat, poster promosi tempel, hingga daftar menu.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Kertas Art Paper 120/150 gsm & HVS</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Warna tajam, opsi laminasi Glossy/Doff</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Poster / Brosur">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- 4. Klip Obat Sablon -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="medis-usaha">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-capsule-pill"></i></div>
+                <h5 class="fw-bold mb-1">Plastik Klip Obat Sablon</h5>
+                <p class="text-muted small mb-2">Klip obat custom nama apotek, klinik, puskesmas, dan rumah sakit.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Sablon tinta khusus tajam & anti-luntur</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Tersedia lengkap berbagai ukuran medis</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Plastik Klip Obat Sablon">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- 5. Faktur & Nota NCR -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="medis-usaha">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-receipt-cutoff"></i></div>
+                <h5 class="fw-bold mb-1">Faktur, Nota & Kwitansi NCR</h5>
+                <p class="text-muted small mb-2">Nota rangkap langsung tembus tanpa karbon untuk toko & kantor.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Pilihan 2 ply, 3 ply, hingga 4 ply</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Bisa tambah nomor urut (Numerator)</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Faktur / Nota NCR">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- 6. Stiker Label & Kemasan -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="sablon-label">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-tags"></i></div>
+                <h5 class="fw-bold mb-1">Stiker Label & Sablon Plastik</h5>
+                <p class="text-muted small mb-2">Label produk UMKM, botol, kemasan makanan, serta sablon kresek.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Stiker Chromo, Vinyl anti-air & Transparan</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Sudah termasuk cutting sesuai bentuk</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Stiker Label / Sablon Plastik">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- 7. Sablon Kaos & Goodie Bag -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="sablon-label">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-bag-heart"></i></div>
+                <h5 class="fw-bold mb-1">Sablon Kaos & Goodie Bag</h5>
+                <p class="text-muted small mb-2">Sablon kaos panitia, seragam komunitas, totebag, dan tas spunbond.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Sablon Plastisol, Rubber, maupun DTF</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Sablon pekat, awet, dan tidak mudah retak</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Sablon Kaos / Goodie Bag">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- 8. Kalender & Buku Yasin -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="undangan">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-calendar3"></i></div>
+                <h5 class="fw-bold mb-1">Kalender, Buku Yasin & Map</h5>
+                <p class="text-muted small mb-2">Kalender promosi, buku Yasin tahlil, hingga map kantor & sekolah.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Kalender dinding klem seng / spiral</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Buku Yasin softcover & hardcover</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Kalender / Buku Yasin / Map">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- 9. Stempel & ID Card -->
+          <div class="col-12 col-sm-6 col-lg-4 service-card-item" data-cat="medis-usaha">
+            <div class="content-card">
+              <div>
+                <div class="icon-box"><i class="bi bi-person-badge"></i></div>
+                <h5 class="fw-bold mb-1">Stempel Warna, Kartu Nama & ID Card</h5>
+                <p class="text-muted small mb-2">Perlengkapan administrasi kantor, toko, dan panitia kegiatan.</p>
+                <ul class="spec-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Stempel flash otomatis tanpa bantalan</li>
+                  <li><i class="bi bi-check-circle-fill"></i> ID Card PVC tebal & tali lanyard</li>
+                </ul>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Stempel / Kartu Nama / ID Card">
+                <i class="bi bi-whatsapp me-1"></i>Pesan Layanan Ini
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="emptyServiceMsg" class="text-center py-4 d-none">
+          <p class="text-muted mb-2">Layanan tidak ditemukan. Silakan tanyakan langsung kebutuhan Anda via WhatsApp.</p>
+          <button type="button" class="btn btn-wa-main switch-tab-shortcut" data-target-tab="tab-order">Tanya Admin via WA</button>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- TAB 2: KATALOG PRODUK & CONTOH SPESIFIKASI                -->
+      <!-- ========================================================= -->
+      <section id="tab-katalog" class="tab-panel d-none">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 gap-2">
+          <div>
+            <h2 class="h4 fw-bold m-0">Katalog Sampel Produksi Nita Sablon</h2>
+            <small class="text-muted">Pilih kategori katalog untuk melihat contoh produk & ukuran standar</small>
+          </div>
+          <div class="sub-filter-scroll">
+            <button class="sub-pill active" data-catfilter="all">Semua Katalog</button>
+            <button class="sub-pill" data-catfilter="medis">Klip Obat & Faktur</button>
+            <button class="sub-pill" data-catfilter="event">Undangan & Spanduk</button>
+            <button class="sub-pill" data-catfilter="umkm">Label & Sablon</button>
+          </div>
+        </div>
+
+        <div class="row g-3 g-md-4" id="catalogContainer">
+          <div class="col-12 col-sm-6 col-lg-4 catalog-item" data-catgroup="medis">
+            <div class="content-card">
+              <div>
+                <div class="catalog-thumb" style="background: linear-gradient(135deg, #0284c7, #0369a1);">
+                  <i class="bi bi-capsule fs-1 mb-1"></i>
+                  <span class="fw-bold">Klip Obat Sablon 1–2 Warna</span>
+                </div>
+                <h6 class="fw-bold">Plastik Klip Obat Apotek & Klinik</h6>
+                <p class="text-muted small mb-2">Ukuran populer: 7x10 cm, 8.7x13 cm, 10x15 cm. Sablon jelas untuk aturan pakai pagi/siang/malam.</p>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Plastik Klip Obat Sablon">
+                Minta Daftar Harga Klip Obat
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 catalog-item" data-catgroup="medis">
+            <div class="content-card">
+              <div>
+                <div class="catalog-thumb" style="background: linear-gradient(135deg, #0f172a, #334155);">
+                  <i class="bi bi-receipt fs-1 mb-1"></i>
+                  <span class="fw-bold">Faktur & Nota NCR Rangkap</span>
+                </div>
+                <h6 class="fw-bold">Buku Nota Penjualan / Surat Jalan</h6>
+                <p class="text-muted small mb-2">Ukuran 1/2 Folio, 1/3 Folio, hingga Folio penuh. Isi 50 set/buku (2 ply atau 3 ply) dengan porporasi rapi.</p>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Faktur / Nota NCR">
+                Minta Daftar Harga Faktur
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 catalog-item" data-catgroup="event">
+            <div class="content-card">
+              <div>
+                <div class="catalog-thumb" style="background: linear-gradient(135deg, #d97706, #b45309);">
+                  <i class="bi bi-envelope-heart fs-1 mb-1"></i>
+                  <span class="fw-bold">Undangan Softcover & Blangko</span>
+                </div>
+                <h6 class="fw-bold">Undangan Pernikahan & Khitan</h6>
+                <p class="text-muted small mb-2">Tersedia katalog blangko ekonomis hingga cetak custom full color dengan lipat 2 atau lipat 3.</p>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Cetak Undangan">
+                Lihat Pilihan Model via WA
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 catalog-item" data-catgroup="event">
+            <div class="content-card">
+              <div>
+                <div class="catalog-thumb" style="background: linear-gradient(135deg, #059669, #047857);">
+                  <i class="bi bi-easel2 fs-1 mb-1"></i>
+                  <span class="fw-bold">Spanduk Toko & X-Banner</span>
+                </div>
+                <h6 class="fw-bold">Cetak Outdoor & Indoor High-Res</h6>
+                <p class="text-muted small mb-2">Cetak meteran sesuai ukuran lokasi (misal 2x1 m, 3x1 m, 4x1 m) maupun paket X-Banner 60x160 cm.</p>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Spanduk / Banner">
+                Hitung Harga Spanduk
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 catalog-item" data-catgroup="umkm">
+            <div class="content-card">
+              <div>
+                <div class="catalog-thumb" style="background: linear-gradient(135deg, #7c3aed, #5b21b6);">
+                  <i class="bi bi-tags fs-1 mb-1"></i>
+                  <span class="fw-bold">Stiker Kemasan & Sablon Kresek</span>
+                </div>
+                <h6 class="fw-bold">Branding Produk Kuliner & UMKM</h6>
+                <p class="text-muted small mb-2">Stiker bulat/kotak siap tempel untuk botol minuman, box makanan, serta sablon plastik HD/PE.</p>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Stiker Label / Sablon Plastik">
+                Tanya Harga Stiker & Sablon
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 catalog-item" data-catgroup="umkm">
+            <div class="content-card">
+              <div>
+                <div class="catalog-thumb" style="background: linear-gradient(135deg, #e11d48, #be123c);">
+                  <i class="bi bi-bag-heart fs-1 mb-1"></i>
+                  <span class="fw-bold">Sablon Kaos & Goodie Bag</span>
+                </div>
+                <h6 class="fw-bold">Seragam Acara & Tas Promosi</h6>
+                <p class="text-muted small mb-2">Sablon logo depan/belakang pada kaos katun maupun tas spunbond untuk seminar, toko, dan hajatan.</p>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 fw-semibold quick-order-btn" data-service="Sablon Kaos / Goodie Bag">
+                Tanya Harga Sablon Kaos
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- TAB 3: CARA ORDER (PILIH METODE ORDER) & FORM WHATSAPP    -->
+      <!-- ========================================================= -->
+      <section id="tab-order" class="tab-panel d-none">
+        <div class="mb-4">
+          <h2 class="h4 fw-bold m-0">Pilih Cara Pemesanan yang Paling Nyaman</h2>
+          <small class="text-muted">Kami menyediakan beberapa pilihan cara order sesuai kebutuhan Anda</small>
+        </div>
+
+        <!-- Filter Pilihan Cara Order -->
+        <div class="sub-filter-scroll mb-4">
+          <button class="sub-pill active" data-ordermode="mode-online">1. Order Online via Form WA</button>
+          <button class="sub-pill" data-ordermode="mode-desain">2. Belum Punya Desain (Bantu Desain)</button>
+          <button class="sub-pill" data-ordermode="mode-repeat">3. Cetak Ulang / Pengadaan Rutin</button>
+          <button class="sub-pill" data-ordermode="mode-langsung">4. Datang Langsung ke Workshop</button>
+        </div>
+
+        <!-- Penjelasan Metode Order Terpilih -->
+        <div class="content-card mb-4 bg-white">
+          <div id="mode-online" class="order-mode-info">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="badge bg-success">Paling Cepat</span>
+              <h6 class="fw-bold m-0">Cara Order Online via WhatsApp</h6>
+            </div>
+            <p class="text-muted small mb-0">
+              Isi formulir di bawah ini, lalu kirim ke WhatsApp <strong>0813-7167-0202</strong>. Setelah admin mengonfirmasi total biaya dan preview desain disetujui, pesanan langsung diproses dan bisa dikirim via kurir atau diambil saat selesai.
+            </p>
+          </div>
+
+          <div id="mode-desain" class="order-mode-info d-none">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="badge bg-info text-dark">Gratis Konsultasi Layout</span>
+              <h6 class="fw-bold m-0">Order dengan Bantuan Desain</h6>
+            </div>
+            <p class="text-muted small mb-0">
+              Belum punya file siap cetak? Pilih status desain <strong>"Minta dibantu desainkan"</strong> pada form di bawah, lalu kirimkan teks/konsep atau foto contoh melalui chat WhatsApp. Kami akan buatkan draft desain untuk Anda periksa sebelum dicetak.
+            </p>
+          </div>
+
+          <div id="mode-repeat" class="order-mode-info d-none">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="badge bg-primary">Khusus Apotek, Toko & Kantor</span>
+              <h6 class="fw-bold m-0">Order Cetak Ulang / Langganan Rutin</h6>
+            </div>
+            <p class="text-muted small mb-0">
+              Untuk pemesanan ulang klip obat sablon, faktur/nota NCR, atau stiker yang pernah dicetak di Nita Sablon, cukup pilih <strong>"Cetak ulang (repeat order)"</strong> dan sebutkan nama usaha Anda agar data cetakan lama langsung diproses.
+            </p>
+          </div>
+
+          <div id="mode-langsung" class="order-mode-info d-none">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="badge bg-warning text-dark">Konsultasi Tatap Muka</span>
+              <h6 class="fw-bold m-0">Order Langsung di Tempat</h6>
+            </div>
+            <p class="text-muted small mb-0">
+              Anda dapat datang langsung pada jam operasional <strong>Senin – Sabtu pukul 08.00 – 17.30 WIB</strong> untuk melihat langsung sampel bahan kertas, blangko undangan, dan hasil sablon. Hubungi WA <strong>0813-7167-0202</strong> untuk share lokasi workshop.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Langkah Singkat -->
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-md-3">
+            <div class="content-card p-3">
+              <span class="step-badge">1</span>
+              <div class="fw-bold small">Kirim Detail Order</div>
+              <small class="text-muted">Pilih layanan & jumlah via form WA.</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="content-card p-3">
+              <span class="step-badge">2</span>
+              <div class="fw-bold small">ACC Preview Desain</div>
+              <small class="text-muted">Cek tulisan & ukuran sebelum cetak.</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="content-card p-3">
+              <span class="step-badge">3</span>
+              <div class="fw-bold small">Proses Produksi</div>
+              <small class="text-muted">Cetak & finishing rapi tepat waktu.</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="content-card p-3">
+              <span class="step-badge">4</span>
+              <div class="fw-bold small">Ambil / Kirim</div>
+              <small class="text-muted">Pesanan siap digunakan.</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Kirim Pesanan ke WhatsApp -->
+        <div class="content-card">
+          <h5 class="fw-bold mb-1">Form Pemesanan Cepat ke WhatsApp</h5>
+          <p class="text-muted small mb-3">Otomatis menyusun pesan ke WhatsApp Admin Nita Sablon (<strong>0813-7167-0202</strong>).</p>
+
+          <form id="waOrderForm" novalidate>
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label for="customerName" class="form-label fw-semibold small">Nama Anda / Nama Usaha *</label>
+                <input type="text" class="form-control" id="customerName" placeholder="Contoh: Budi / Apotek Sehat" required>
+                <div class="invalid-feedback">Mohon isi nama Anda terlebih dahulu.</div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="serviceType" class="form-label fw-semibold small">Jenis Layanan Cetak *</label>
+                <select class="form-select" id="serviceType" required>
+                  <option value="" selected disabled>-- Pilih Layanan --</option>
+                  <option value="Cetak Undangan">Cetak Undangan</option>
+                  <option value="Spanduk / Banner">Spanduk / Baliho / X-Banner</option>
+                  <option value="Poster / Brosur">Poster / Brosur / Flyer</option>
+                  <option value="Plastik Klip Obat Sablon">Plastik Klip Obat Sablon</option>
+                  <option value="Faktur / Nota NCR">Faktur / Nota / Kwitansi NCR</option>
+                  <option value="Stiker Label / Sablon Plastik">Stiker Label / Sablon Plastik</option>
+                  <option value="Sablon Kaos / Goodie Bag">Sablon Kaos / Goodie Bag</option>
+                  <option value="Kalender / Buku Yasin / Map">Kalender / Buku Yasin / Map</option>
+                  <option value="Stempel / Kartu Nama / ID Card">Stempel / Kartu Nama / ID Card</option>
+                  <option value="Kebutuhan Cetak Lainnya">Kebutuhan Cetak Lainnya</option>
+                </select>
+                <div class="invalid-feedback">Silakan pilih jenis layanan cetak.</div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="orderQty" class="form-label fw-semibold small">Perkiraan Jumlah / Ukuran *</label>
+                <input type="text" class="form-control" id="orderQty" placeholder="Contoh: 300 pcs / 3x1 meter / 10 buku" required>
+                <div class="invalid-feedback">Mohon masukkan perkiraan jumlah atau ukuran.</div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="designStatus" class="form-label fw-semibold small">Status Desain</label>
+                <select class="form-select" id="designStatus">
+                  <option value="Sudah punya file siap cetak">Sudah punya file siap cetak</option>
+                  <option value="Minta dibantu desainkan">Minta dibantu desainkan</option>
+                  <option value="Cetak ulang (repeat order)">Cetak ulang (repeat order)</option>
+                </select>
+              </div>
+
+              <div class="col-12">
+                <label for="orderNotes" class="form-label fw-semibold small">Catatan Tambahan (Opsional)</label>
+                <textarea class="form-control" id="orderNotes" rows="2" placeholder="Detail bahan, warna tinta, jumlah rangkap, atau target tanggal selesai..."></textarea>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="btn btn-wa-main w-100 py-2">
+                  <i class="bi bi-whatsapp me-2"></i>Kirim Pesanan ke WhatsApp (0813-7167-0202)
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- TAB 4: TENTANG KAMI, KEUNGGULAN & FAQ                     -->
+      <!-- ========================================================= -->
+      <section id="tab-tentang" class="tab-panel d-none">
+        <div class="row g-4">
+          <div class="col-12 col-lg-6">
+            <div class="content-card">
+              <div>
+                <span class="badge bg-primary-subtle text-primary mb-2">Tentang Nita Sablon</span>
+                <h3 class="h5 fw-bold">Mitra Percetakan & Sablon untuk Pribadi hingga Usaha</h3>
+                <p class="text-muted small">
+                  <strong>Nita Sablon</strong> hadir untuk membantu memenuhi kebutuhan cetak dan sablon sehari-hari dengan mengutamakan kerapian hasil, ketajaman warna, serta ketepatan waktu pengerjaan.
+                </p>
+                <div class="row g-2 mt-2">
+                  <div class="col-6">
+                    <div class="p-2 rounded bg-light small">
+                      <i class="bi bi-palette2 text-primary me-1"></i> <strong>Tinta Berkualitas</strong><br>
+                      <span class="text-muted">Tajam & tidak mudah luntur</span>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="p-2 rounded bg-light small">
+                      <i class="bi bi-cash-coin text-success me-1"></i> <strong>Harga Bersahabat</strong><br>
+                      <span class="text-muted">Cocok untuk UMKM & grosir</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-3 pt-3 border-top small">
+                <div><strong>Kontak WhatsApp:</strong> 0813-7167-0202</div>
+                <div><strong>Jam Operasional:</strong> Senin – Sabtu, 08.00 – 17.30 WIB</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="content-card">
+              <h3 class="h5 fw-bold mb-3">Pertanyaan yang Sering Diajukan (FAQ)</h3>
+              <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button py-2 small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                      Bisa pesan kalau belum punya desain?
+                    </button>
+                  </h2>
+                  <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body small text-muted py-2">
+                      Bisa. Kirimkan saja teks atau contoh referensi via WhatsApp, tim kami bantu buatkan layout desainnya sebelum dicetak.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed py-2 small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                      Berapa lama proses pengerjaan cetakan?
+                    </button>
+                  </h2>
+                  <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body small text-muted py-2">
+                      Spanduk, poster, dan stiker umumnya selesai 1–2 hari kerja. Undangan, faktur NCR, dan sablon klip obat menyesuaikan jumlah pesanan (3–7 hari kerja).
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed py-2 small fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q3">
+                      Apakah bisa kirim pesanan ke luar kota?
+                    </button>
+                  </h2>
+                  <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body small text-muted py-2">
+                      Bisa. Pesanan yang selesai dapat dikirim melalui kurir instan dalam kota maupun ekspedisi/travel ke luar kota.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER RINGKAS -->
+  <footer class="py-3 bg-dark text-white-50 mt-auto">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small">
+      <div><strong class="text-white">Nita Sablon</strong> — Percetakan & Sablon Lengkap</div>
+      <div>&copy; <span id="yearNow"></span> Nita Sablon • WA: 0813-7167-0202</div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/6281371670202?text=Halo%20Nita%20Sablon,%20saya%20ingin%20tanya%20info%20dan%20harga%20cetak." class="floating-wa">
+    <i class="bi bi-whatsapp fs-5"></i>
+    <span>Chat WA</span>
+  </a>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const ADMIN_WA = '6281371670202';
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+
+    // 1. Navigasi Tab Utama (Layanan, Katalog, Cara Order, Tentang)
+    const mainTabBtns = document.querySelectorAll('.main-tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    function activateMainTab(targetId) {
+      mainTabBtns.forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-tab') === targetId);
+      });
+      tabPanels.forEach(panel => {
+        panel.classList.toggle('d-none', panel.id !== targetId);
+      });
+    }
+
+    mainTabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        activateMainTab(btn.getAttribute('data-tab'));
+      });
+    });
+
+    // Tombol pintas di banner intro
+    document.querySelectorAll('.switch-tab-shortcut').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-target-tab');
+        activateMainTab(target);
+        document.querySelector('.main-filter-bar').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // 2. Sub-Filter & Pencarian di Tab Layanan Cetak
+    const serviceSearchInput = document.getElementById('serviceSearchInput');
+    const subServicePills = document.querySelectorAll('[data-subfilter]');
+    const serviceCards = document.querySelectorAll('.service-card-item');
+    const emptyServiceMsg = document.getElementById('emptyServiceMsg');
+    let activeServiceCat = 'all';
+
+    function updateServiceFilter() {
+      const keyword = serviceSearchInput.value.toLowerCase().trim();
+      let shown = 0;
+
+      serviceCards.forEach(card => {
+        const matchCat = activeServiceCat === 'all' || card.getAttribute('data-cat') === activeServiceCat;
+        const matchText = card.textContent.toLowerCase().includes(keyword);
+        if (matchCat && matchText) {
+          card.classList.remove('d-none');
+          shown++;
+        } else {
+          card.classList.add('d-none');
+        }
+      });
+
+      emptyServiceMsg.classList.toggle('d-none', shown > 0);
+    }
+
+    subServicePills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        subServicePills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        activeServiceCat = pill.getAttribute('data-subfilter');
+        updateServiceFilter();
+      });
+    });
+
+    serviceSearchInput.addEventListener('input', updateServiceFilter);
+
+    // 3. Sub-Filter di Tab Katalog Produk
+    const catPills = document.querySelectorAll('[data-catfilter]');
+    const catalogItems = document.querySelectorAll('.catalog-item');
+
+    catPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        catPills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        const filterVal = pill.getAttribute('data-catfilter');
+
+        catalogItems.forEach(item => {
+          item.classList.toggle('d-none', filterVal !== 'all' && item.getAttribute('data-catgroup') !== filterVal);
+        });
+      });
+    });
+
+    // 4. Filter Pilihan Cara Order di Tab Cara Order
+    const orderModePills = document.querySelectorAll('[data-ordermode]');
+    const orderModeInfos = document.querySelectorAll('.order-mode-info');
+
+    orderModePills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        orderModePills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        const modeId = pill.getAttribute('data-ordermode');
+
+        orderModeInfos.forEach(info => {
+          info.classList.toggle('d-none', info.id !== modeId);
+        });
+      });
+    });
+
+    // 5. Klik "Pesan Layanan Ini" -> Pindah ke Tab Order & Isi Otomatis Pilihan Layanan
+    const serviceSelect = document.getElementById('serviceType');
+    document.querySelectorAll('.quick-order-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const chosenService = btn.getAttribute('data-service');
+        serviceSelect.value = chosenService;
+        activateMainTab('tab-order');
+        document.querySelector('.main-filter-bar').scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => document.getElementById('customerName').focus(), 400);
+      });
+    });
+
+    // 6. Kirim Form ke WhatsApp
+    const waOrderForm = document.getElementById('waOrderForm');
+    waOrderForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!waOrderForm.checkValidity()) {
+        e.stopPropagation();
+        waOrderForm.classList.add('was-validated');
+        return;
+      }
+
+      const name = document.getElementById('customerName').value.trim();
+      const service = serviceSelect.value;
+      const qty = document.getElementById('orderQty').value.trim();
+      const design = document.getElementById('designStatus').value;
+      const notes = document.getElementById('orderNotes').value.trim() || '-';
+
+      const text =
+        `Halo *Nita Sablon*, saya ingin menanyakan harga / memesan cetakan:\n\n` +
+        `• *Nama / Usaha:* ${name}\n` +
+        `• *Layanan Cetak:* ${service}\n` +
+        `• *Jumlah / Ukuran:* ${qty}\n` +
+        `• *Status Desain:* ${design}\n` +
+        `• *Catatan:* ${notes}\n\n` +
+        `Mohon info harga dan estimasi selesainya. Terima kasih!`;
+
+      window.location.href = `https://wa.me/${ADMIN_WA}?text=${encodeURIComponent(text)}`;
+    });
+  </script>
+</body>
+</html>
